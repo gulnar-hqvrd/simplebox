@@ -1,0 +1,122 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); */
+
+
+/* p {
+  font-family: "Roboto", sans-serif;
+  font-size: 40px;
+  font-weight: 100;
+  font-style: normal;
+  font-variant: small-caps;
+    text-align: center;
+    text-align: justify; */
+
+    /* font: 3rem 200 sans-serif; 
+    font:italic bold 3rem Arial,sans-serif
+    bir hisseye salmaq olur */
+/* } */
+
+
+/* p> a{
+    text-decoration: underline dotted red 15px;
+} */
+/* 
+h2{
+    font-size: 20mm;
+} */
+
+/* 
+.example{
+    font-size: 40px;
+}
+
+h2{
+font-size: 2em;
+} */
+
+/* h2{
+    font-size: 3rem; /
+} */
+
+/* 1rem = html defaul font-size 1rem - 16px 2rem = 36px */
+/* 1 em parentinden gotururu */
+
+/* responsiblikde deysisiklik etmek remde daha uygundur  */
+
+:root {
+  --heading-1-size: 4rem;
+  --heading-2-size: 3rem;
+  --heading-3-size: 2rem;
+  --heading-4-size: 1rem;
+  --font-weight-light:300;
+  --font-weight-normal:400;
+  --font-weight-medium:500;
+  --font-weight-bold:600;
+  --font-weight-bolder:700;
+}
+
+/* h2{
+font-size: var(--heading-1-size);
+}
+
+p{
+    font-size: var(--heading-4-size);
+} */
+
+
+/* html link kimi qosulma ile import qosulmasinda problme nedi */
+
+/* @font-face {
+    font-family: ;
+    src: url();
+} */ 
+
+/* yukleyende bele qoyulur ttf sonlugu olani */
+
+
+
+.flex {
+    display: flex;
+    justify-content: center;
+}
+.box{
+    width: 20%;
+    /* border: 1px solid red; */
+    padding: 10px;
+    margin-left: 20px;
+    border:  1px solid gray;
+}
+.box  i{
+    font-size: 100px;
+    border: 1px sol black;
+    padding-top: 30px;
+    border-radius: 50%;
+    color: darkblue;;
+    height: 150px;
+    width: 150px;
+    background-color: black;
+
+}
+
+.button{
+    text-align: center;
+ 
+}
+
+button {
+       padding: 5px 30px;
+       background-color: blueviolet;
+       border: 1px solid transparent;
+       border-radius: 2px;
+       font-weight: bold;
+}
+
+.box-i{
+    padding: 40px 20px   ;
+    text-align: center;
+    background-color: darkblue;
+}
+
+.bold{
+    font-weight: bold;
+}
+
